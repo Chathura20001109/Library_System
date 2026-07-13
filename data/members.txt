@@ -1,0 +1,4 @@
+4|we|ee|STANDARD|||0
+3|Chathura|chathuranavodya86@gmail.com|PREMIUM|||0
+1|Bob Carter|bob@example.com|STANDARD|||0
+2|Priya Shah|priya@example.com|PREMIUM|||0

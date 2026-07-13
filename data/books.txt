@@ -1,0 +1,5 @@
+1|The Pragmatic Programmer|David Thomas|978-0135957059|Technology|2019|3|3
+2|Dune|Frank Herbert|978-0441013593|Fantasy|1965|2|2
+3|Sapiens|Yuval Noah Harari|978-0062316097|Non-Fiction|2011|4|4
+4|A Brief History of Time|Stephen Hawking|978-0553380163|Science|1988|2|2
+5|Steve Jobs|Walter Isaacson|978-1451648539|Biography|2011|1|1
